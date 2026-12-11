@@ -1,156 +1,700 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <meta charset='utf-8'>
-    <meta http-equiv="X-UA-Compatible" content="chrome=1">
-    <link href='https://fonts.googleapis.com/css?family=Chivo:900' rel='stylesheet' type='text/css'>
-    <link rel="stylesheet" type="text/css" href="stylesheets/stylesheet.css" media="screen" />
-    <link rel="stylesheet" type="text/css" href="stylesheets/pygment_trac.css" media="screen" />
-    <link rel="stylesheet" type="text/css" href="stylesheets/print.css" media="print" />
-    <!-- Latest compiled and minified CSS -->
-    <link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Robert Metzger</title>
+    <meta name="description" content="Robert Metzger — Principal Software Engineer at Confluent, PMC Chair & Committer at Apache Flink, Co-Founder of data Artisans (Ververica), ASF Member.">
+    <link rel="canonical" href="https://robertmetzger.de/">
 
-    <!-- Optional theme -->
-    <link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-theme.min.css">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Robert Metzger">
+    <meta property="og:description" content="Principal Software Engineer at Confluent; PMC Chair & Committer at Apache Flink; Co-Founder of data Artisans (Ververica); ASF Member.">
+    <meta property="og:url" content="https://robertmetzger.de/">
 
-    <!-- Latest compiled and minified JavaScript -->
-    <script src="//netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js"></script>
+    <!-- Minimal inline SVG favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318181b'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='28' font-weight='600' letter-spacing='-1' fill='%23fafaf9'%3ERM%3C/text%3E%3C/svg%3E">
 
-    <link href="//netdna.bootstrapcdn.com/font-awesome/3.2.1/css/font-awesome.css" rel="stylesheet">
-    <!--[if lt IE 9]>
-    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-    <style>
-     .icon-hover:hover{color:#268ED4}
-     a:hover{
-      text-decoration: none;
-     }
-     a {
-      color: black;
-     }
-    </style>
-
-    <title>robertmetzger.de</title>
+    <link rel="stylesheet" href="stylesheets/style.css">
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
 
   <body>
-    <div id="container">
-      <div class="inner">
-        <header>
-          <h1>RobertMetzger.de</h1>
-        </header>
-        <p>Co-Founder of <a href="https://ververica.com/">Ververica (formerly data Artisans)</a>, PMC member at <a href="http://flink.apache.org">Apache Flink</a> and a member of the <a href="http://apache.org/">Apache Software Foundation</a></p>
-        <hr>
+    <div class="page">
+      <header class="site-header">
+        <div class="header-top">
+          <h1 class="site-title">Robert Metzger</h1>
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle color theme"
+            title="Toggle color theme"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"/>
+              <line x1="12" y1="1" x2="12" y2="3"/>
+              <line x1="12" y1="21" x2="12" y2="23"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+              <line x1="1" y1="12" x2="3" y2="12"/>
+              <line x1="21" y1="12" x2="23" y2="12"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+          </button>
+        </div>
 
-        <h3>Profiles</h3>
+        <p class="bio">
+          Principal Software Engineer at <a href="https://www.confluent.io/">Confluent</a>;
+          PMC Chair &amp; Committer at <a href="https://flink.apache.org/">Apache Flink</a>;
+          Co-Founder of data Artisans (<a href="https://www.ververica.com/">Ververica</a>);
+          <a href="https://www.apache.org/">ASF</a> Member.
+        </p>
 
-        <section id="main_content">
-          <div class="row">
-            <div class="col-md-4">
-             <a class="icon-hover icon-linkedin-sign icon-4x" target="_blank" href="http://de.linkedin.com/in/metzgerrobert"></a>
-            </div>
-            <div class="col-md-4">
-              <a href="https://twitter.com/rmetzger_" target="_blank" class="icon-twitter-sign icon-hover icon-4x">
+        <nav aria-label="Profiles">
+          <ul class="profiles">
+            <li>
+              <a href="https://github.com/rmetzger" rel="me">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.03 11.03 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                <span>GitHub</span>
               </a>
-            </div>
-            <div class="col-md-4">
-              <a href="https://github.com/rmetzger" target="_blank" >
-                <i class="icon-github-sign icon-hover icon-4x"></i>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/metzgerrobert" rel="me">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z"/></svg>
+                <span>LinkedIn</span>
               </a>
+            </li>
+            <li>
+              <a href="https://x.com/rmetzger_" rel="me">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                <span>X</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://speakerdeck.com/rmetzger" rel="me">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                <span>Speaker Deck</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.slideshare.net/robertmetzger1" rel="me">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M8 10h8"/><path d="M8 13h5"/></svg>
+                <span>SlideShare</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <section aria-labelledby="talks-writing-heading">
+          <div class="section-header">
+            <h2 class="section-title" id="talks-writing-heading">Talks &amp; Writing</h2>
+            <div class="filters" role="group" aria-label="Filter entries by type">
+              <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-filter="talk" aria-pressed="false">Talks</button>
+              <button type="button" class="filter-btn" data-filter="article" aria-pressed="false">Articles</button>
+              <button type="button" class="filter-btn" data-filter="podcast" aria-pressed="false">Podcasts</button>
             </div>
           </div>
-          
-          <div class="row" style="margin-top:50px">
-            <div class="col-md-6">
-              <a href="https://twitter.com/rmetzger_" class="twitter-follow-button" data-show-count="false">Follow @rmetzger_</a>
-<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+'://platform.twitter.com/widgets.js';fjs.parentNode.insertBefore(js,fjs);}}(document, 'script', 'twitter-wjs');</script>
+
+          <div class="timeline" id="timeline-recent">
+            <!-- 2026 -->
+            <div class="year-group" data-year="2026">
+              <h3 class="year-label">2026</h3>
+              <ul class="entry-list">
+                <li class="entry" data-type="talk">
+                  <span class="entry-title">
+                    <a href="https://speakerdeck.com/rmetzger/current-sf-2026-flink-community-checkpoint">2026 Apache Flink Community Checkpoint</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Current SF</span>
+                    <span class="sep">&middot;</span>
+                    <span>Talk</span>
+                    <span class="sep">&middot;</span>
+                    <a href="https://speakerdeck.com/rmetzger/current-sf-2026-flink-community-checkpoint">Slides</a>
+                  </div>
+                </li>
+                <li class="entry" data-type="talk">
+                  <span class="entry-title">
+                    <a href="https://speakerdeck.com/rmetzger/current-sf-2026-sizing-benchmarking-and-performance-tuning-apache-flink-clusters-1">Sizing, Benchmarking and Performance Tuning Apache Flink Clusters</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Current SF</span>
+                    <span class="sep">&middot;</span>
+                    <span>Talk</span>
+                    <span class="sep">&middot;</span>
+                    <a href="https://speakerdeck.com/rmetzger/current-sf-2026-sizing-benchmarking-and-performance-tuning-apache-flink-clusters-1">Slides</a>
+                  </div>
+                </li>
+              </ul>
             </div>
-            <div class="col-md-6">
-              <iframe src="http://ghbtns.com/github-btn.html?user=rmetzger&type=follow"
-              allowtransparency="true" frameborder="0" scrolling="0" width="132" height="20"></iframe>
-              
+
+            <!-- 2025 -->
+            <div class="year-group" data-year="2025">
+              <h3 class="year-label">2025</h3>
+              <ul class="entry-list">
+                <li class="entry" data-type="article">
+                  <span class="entry-title">
+                    <a href="https://developer.confluent.io/newsletter/announcing-confluent-platform-80/">Know Your Developer: Q&amp;A on Apache Flink &amp; Stream Processing</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Confluent Developer Newsletter</span>
+                    <span class="sep">&middot;</span>
+                    <span>Interview</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 2023 -->
+            <div class="year-group" data-year="2023">
+              <h3 class="year-label">2023</h3>
+              <ul class="entry-list">
+                <li class="entry" data-type="podcast">
+                  <span class="entry-title">
+                    <a href="https://www.youtube.com/watch?v=RkSMEMswq3M">Is Flink the answer to the ETL problem?</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Podcast</span>
+                    <span class="sep">&middot;</span>
+                    <a href="https://www.youtube.com/watch?v=RkSMEMswq3M">Video</a>
+                  </div>
+                </li>
+                <li class="entry" data-type="article">
+                  <span class="entry-title">
+                    <a href="https://www.decodable.co/blog/stream-processing-an-overview">Stream Processing &mdash; an Overview</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Decodable Blog</span>
+                    <span class="sep">&middot;</span>
+                    <span>Article</span>
+                  </div>
+                </li>
+                <li class="entry" data-type="talk">
+                  <span class="entry-title">
+                    <a href="https://speakerdeck.com/rmetzger/3-flink-mistakes-we-made-so-you-wont-have-to">3 Flink Mistakes We Made So You Won&rsquo;t Have To</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Current 2023 (with Sharon Xie)</span>
+                    <span class="sep">&middot;</span>
+                    <span>Talk</span>
+                    <span class="sep">&middot;</span>
+                    <a href="https://speakerdeck.com/rmetzger/3-flink-mistakes-we-made-so-you-wont-have-to">Slides</a>
+                  </div>
+                </li>
+                <li class="entry" data-type="podcast">
+                  <span class="entry-title">
+                    <a href="https://www.youtube.com/watch?v=zoRYGBrjD5g">Inside Apache Flink &amp; Diving Deep into Apache Flink</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Real-Time Analytics Podcast</span>
+                    <span class="sep">&middot;</span>
+                    <a href="https://www.youtube.com/watch?v=zoRYGBrjD5g">Ep. 13</a>
+                    <span class="sep">&middot;</span>
+                    <a href="https://www.youtube.com/watch?v=KIt833ls5qg">Ep. 14</a>
+                  </div>
+                </li>
+                <li class="entry" data-type="talk">
+                  <span class="entry-title">
+                    <a href="https://www.youtube.com/watch?v=04pwWlxXL-U">Tiny Flink: Minimizing the Memory Footprint of Apache Flink</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Berlin Buzzwords</span>
+                    <span class="sep">&middot;</span>
+                    <span>Talk</span>
+                    <span class="sep">&middot;</span>
+                    <a href="https://speakerdeck.com/rmetzger/tiny-flink-minimizing-the-memory-footprint-of-apache-flink">Slides</a>
+                    <span class="sep">&middot;</span>
+                    <a href="https://www.youtube.com/watch?v=04pwWlxXL-U">Video</a>
+                  </div>
+                </li>
+                <li class="entry" data-type="article">
+                  <span class="entry-title">
+                    <a href="https://www.decodable.co/blog/five-drivers-behind-the-rapid-rise-of-apache-flink">Five Drivers Behind the Rapid Rise of Apache Flink</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Decodable Blog / Datanami</span>
+                    <span class="sep">&middot;</span>
+                    <span>Article</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 2022 -->
+            <div class="year-group" data-year="2022">
+              <h3 class="year-label">2022</h3>
+              <ul class="entry-list">
+                <li class="entry" data-type="talk">
+                  <span class="entry-title">
+                    <a href="https://speakerdeck.com/rmetzger/whats-new-in-flink-1-dot-16">What&rsquo;s New in Apache Flink 1.16</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Talk</span>
+                    <span class="sep">&middot;</span>
+                    <a href="https://speakerdeck.com/rmetzger/whats-new-in-flink-1-dot-16">Slides</a>
+                  </div>
+                </li>
+                <li class="entry" data-type="article">
+                  <span class="entry-title">
+                    <a href="https://www.decodable.co/blog/real-time-joins-with-decodable">Real Time Streaming Joins With SQL</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Decodable Blog</span>
+                    <span class="sep">&middot;</span>
+                    <span>Article</span>
+                  </div>
+                </li>
+                <li class="entry" data-type="talk">
+                  <span class="entry-title">
+                    <a href="https://speakerdeck.com/rmetzger/introduction-to-apache-flink-at-current-2022">Introduction to Apache Flink</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Current 2022</span>
+                    <span class="sep">&middot;</span>
+                    <span>Talk</span>
+                    <span class="sep">&middot;</span>
+                    <a href="https://speakerdeck.com/rmetzger/introduction-to-apache-flink-at-current-2022">Slides</a>
+                  </div>
+                </li>
+                <li class="entry" data-type="talk">
+                  <span class="entry-title">
+                    <a href="https://speakerdeck.com/rmetzger/the-top-5-mistakes-deploying-apache-flink">The Top 5 Mistakes Deploying Apache Flink</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Talk</span>
+                    <span class="sep">&middot;</span>
+                    <a href="https://speakerdeck.com/rmetzger/the-top-5-mistakes-deploying-apache-flink">Slides</a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 2021 -->
+            <div class="year-group" data-year="2021">
+              <h3 class="year-label">2021</h3>
+              <ul class="entry-list">
+                <li class="entry" data-type="talk">
+                  <span class="entry-title">
+                    <a href="https://www.youtube.com/watch?v=bMUT93--RiU">Autoscaling Apache Flink Applications</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Talk</span>
+                    <span class="sep">&middot;</span>
+                    <a href="https://www.youtube.com/watch?v=bMUT93--RiU">Video</a>
+                  </div>
+                </li>
+                <li class="entry" data-type="article">
+                  <span class="entry-title">
+                    <a href="https://flink.apache.org/2021/05/06/scaling-flink-automatically-with-reactive-mode/">Scaling Flink Automatically with Reactive Mode</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Apache Flink Blog</span>
+                    <span class="sep">&middot;</span>
+                    <span>Article</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 2020 -->
+            <div class="year-group" data-year="2020">
+              <h3 class="year-label">2020</h3>
+              <ul class="entry-list">
+                <li class="entry" data-type="talk">
+                  <span class="entry-title">
+                    <a href="https://www.youtube.com/watch?v=iC2aeVY3uZQ">Interview and AMA with the Creators of Stateful Functions</a>
+                  </span>
+                  <div class="entry-meta">
+                    <span>Flink Forward Global</span>
+                    <span class="sep">&middot;</span>
+                    <span>Session</span>
+                    <span class="sep">&middot;</span>
+                    <a href="https://www.youtube.com/watch?v=iC2aeVY3uZQ">Video</a>
+                  </div>
+                </li>
+              </ul>
             </div>
           </div>
 
-          <hr>
-          <h3>Talks & Articles</h3>
-          <h4>2019</h4>
-          <ul>
-            <li>Talk: <a href="https://gotoams.nl/2019/sessions/820">GOTO Amsterdam</a></li>
-            <li>Program Committee: Flink Forward Berlin</li>
-            <li>Talk: <a href="https://sf-2019.flink-forward.org/conference-program#from-stream-processor-to-a-unified-data-processing-system">Flink Forward San Francisco</a></li>
-            <li>Talk: Apache Flink Meetup London: <a href="https://www.slideshare.net/robertmetzger1/how-to-contribute-to-apache-flink-and-flink-at-the-apache-software-foundation">How to contribute to Apache Flink</a></li>
-          </ul>
-          <h4>2018</h4>
-          <ul>
-            <li>Talk: Flink Forward San Francisco</li>
-            <li>Talk: Flink Forward Berlin</li>
-            <li>Talk: Apache Flink Meetup Tel Aviv</li>
-            <li>Article: <a href="https://www.ververica.com/blog/how-to-size-your-apache-flink-cluster-general-guidelines">How To Size Your Apache Flink® Cluster: A Back-of-the-Envelope Calculation</a></li>
-            <li>Article <a href="https://www.ververica.com/blog/getting-started-with-da-platform-on-google-kubernetes-engine">Getting Started with dA Platform on Google Kubernetes Engine</a></li>
-            <li>Briefing with <a href="https://www.datanami.com/2018/09/04/flink-delivers-acid-transactions-on-streaming-data/">datanami on Streaming Ledger</a></li>
-          </ul>
-          <h4>2017</h4>
-          <ul>
-            <li>Talk: Flink Forward San Francisco</li>
-            <li>Talk: Flink Forward Berlin: <a href="https://www.slideshare.net/FlinkForward/flink-forward-berlin-2017-robert-metzger-keep-it-going-how-to-reliably-and-efficiently-operate-apache-flink">Keep it going - How to reliably and efficiently operate Apache Flink</a></li>
-          </ul>
-        <h4>2016</h4>
-          <ul>
-            <li>Talk: QCon London: <a href="http://www.slideshare.net/robertmetzger1/qcon-london-stream-processing-with-apache-flink">Stream Processing with Apache Flink</a></li>
-            <li>Workshop: QCon San Francisco: Stream Processing with Apache Flink</li>
-            <li>Talk: Apache Flink Meetup Berlin: <a href="https://www.slideshare.net/robertmetzger1/apache-flink-community-updates-november-2016-berlin-meetup">Apache Flink Community Updates November 2016</a></li>
-            <li>Talk: GOTO Night Amsterdam</li>
-            <li>Talk: Berlin Buzzwords: <a href="https://berlinbuzzwords.de/16/session/data-streaming-architecture-apache-flink">A Data Streaming Architecture with Apache Flink</a></li>
-            <li>Talk: Taipei Flink Meetup</li>
-            <li>Talk: Flink Forward Berlin: <a href="https://www.slideshare.net/FlinkForward/robert-metzger-connecting-apache-flink-to-the-world-reviewing-the-streaming-connectors">Connecting Apache Flink to the World - Reviewing the streaming connectors</a></li>
-          </ul>
-          <h4>2015</h4>
-          <ul>
-            <li>Talk: Apache Flink Meetup Berlin</li>
-            <li>Talk: Apache Flink Meetup Munich</li>
-            <li>Talk: Chicago Apache Flink Meetup</li>
-            <li>Talk: ApacheCon Big Data Europe</li>
-            <li>Talk: Bay Area Apache Flink Meetup</li>
-            <li>Talk: Hadoop Summit San Jose</li>
-            <li>Talk: Hadoop User Group Paris, France</li>
-            <li>Talk: Big Data Beers Berlin Meetup</li>
-            <li>Article: <a href="https://flink.apache.org/news/2015/12/18/a-year-in-review.html">Flink 2015: A year in review, and a lookout to 2016</a></li>
-            <li>Article: <a href="https://www.ververica.com/blog/kafka-flink-a-practical-how-to">Kafka + Flink: A Practical, How-To Guide
-</a>
-          </ul>
-          <h4>2014</h4>
-          <ul>
-            <li>Talk: Silicon Valley Hands On Programming Events</li>
-            <li>Talk: Pasadena (LA) Big Data User Group</li>
-            <li>Talk: Bitkom Big Data Summit Hanau</li>
-            <li>Article: <a href="https://opensource.googleblog.com/2014/09/google-summer-of-code-wrap-up-apache.html">Google Summer of Code wrap-up: Apache Flink (previously Stratosphere)</a>
-          </ul>
-          <h4>2013</h4>
-          <ul>
-            <li>Talk: Big Data Beers Berlin Meetup</li>
-          </ul>
+          <!-- Earlier Archive (2013–2019) -->
+          <details class="archive" id="archive-earlier">
+            <summary class="archive-summary">
+              <svg class="archive-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+              <span>Earlier (2013&ndash;2019)</span>
+              <span class="archive-count" id="archive-count">29 entries</span>
+            </summary>
 
+            <div class="archive-body" id="timeline-earlier">
+              <!-- 2019 -->
+              <div class="year-group" data-year="2019">
+                <h3 class="year-label">2019</h3>
+                <ul class="entry-list">
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">
+                      <a href="https://www.youtube.com/watch?v=DkNeyCW-eH0">Introduction to Stateful Stream Processing with Apache Flink</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>GOTO Amsterdam</span>
+                      <span class="sep">&middot;</span>
+                      <span>Talk</span>
+                      <span class="sep">&middot;</span>
+                      <a href="https://www.youtube.com/watch?v=DkNeyCW-eH0">Video</a>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Program Committee &mdash; Flink Forward Berlin</span>
+                    <div class="entry-meta">
+                      <span>Flink Forward Berlin</span>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">From Stream Processor to a Unified Data Processing System</span>
+                    <div class="entry-meta">
+                      <span>Flink Forward San Francisco</span>
+                      <span class="sep">&middot;</span>
+                      <span>Talk</span>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">
+                      <a href="https://www.youtube.com/watch?v=70gYyk7WbuI">How to Contribute to Apache Flink</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>Apache Flink Meetup London / Webinar</span>
+                      <span class="sep">&middot;</span>
+                      <span>Talk</span>
+                      <span class="sep">&middot;</span>
+                      <a href="https://www.slideshare.net/robertmetzger1/how-to-contribute-to-apache-flink-and-flink-at-the-apache-software-foundation">Slides</a>
+                      <span class="sep">&middot;</span>
+                      <a href="https://www.youtube.com/watch?v=70gYyk7WbuI">Video</a>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- 2018 -->
+              <div class="year-group" data-year="2018">
+                <h3 class="year-label">2018</h3>
+                <ul class="entry-list">
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Flink Forward San Francisco</span>
+                    <div class="entry-meta"><span>Talk</span></div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Flink Forward Berlin</span>
+                    <div class="entry-meta"><span>Talk</span></div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Apache Flink Meetup Tel Aviv</span>
+                    <div class="entry-meta"><span>Talk</span></div>
+                  </li>
+                  <li class="entry" data-type="article">
+                    <span class="entry-title">
+                      <a href="https://www.ververica.com/developers/flink-cluster-sizing">How To Size Your Apache Flink Cluster: A Back-of-the-Envelope Calculation</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>Ververica Blog</span>
+                      <span class="sep">&middot;</span>
+                      <span>Article</span>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="article">
+                    <span class="entry-title">
+                      <a href="https://www.ververica.com/blog/getting-started-with-da-platform-on-google-kubernetes-engine">Getting Started with dA Platform on Google Kubernetes Engine</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>Ververica Blog</span>
+                      <span class="sep">&middot;</span>
+                      <span>Article</span>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="article">
+                    <span class="entry-title">
+                      <a href="https://www.datanami.com/2018/09/04/flink-delivers-acid-transactions-on-streaming-data/">Briefing on Streaming Ledger</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>Datanami</span>
+                      <span class="sep">&middot;</span>
+                      <span>Article</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- 2017 -->
+              <div class="year-group" data-year="2017">
+                <h3 class="year-label">2017</h3>
+                <ul class="entry-list">
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Flink Forward San Francisco</span>
+                    <div class="entry-meta"><span>Talk</span></div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">
+                      <a href="https://www.slideshare.net/FlinkForward/flink-forward-berlin-2017-robert-metzger-keep-it-going-how-to-reliably-and-efficiently-operate-apache-flink">Keep It Going &mdash; How to Reliably and Efficiently Operate Apache Flink</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>Flink Forward Berlin</span>
+                      <span class="sep">&middot;</span>
+                      <span>Talk</span>
+                      <span class="sep">&middot;</span>
+                      <a href="https://www.slideshare.net/FlinkForward/flink-forward-berlin-2017-robert-metzger-keep-it-going-how-to-reliably-and-efficiently-operate-apache-flink">Slides</a>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- 2016 -->
+              <div class="year-group" data-year="2016">
+                <h3 class="year-label">2016</h3>
+                <ul class="entry-list">
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">
+                      <a href="https://www.slideshare.net/robertmetzger1/qcon-london-stream-processing-with-apache-flink">Stream Processing with Apache Flink</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>QCon London</span>
+                      <span class="sep">&middot;</span>
+                      <span>Talk</span>
+                      <span class="sep">&middot;</span>
+                      <a href="https://www.slideshare.net/robertmetzger1/qcon-london-stream-processing-with-apache-flink">Slides</a>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Stream Processing with Apache Flink</span>
+                    <div class="entry-meta">
+                      <span>QCon San Francisco</span>
+                      <span class="sep">&middot;</span>
+                      <span>Workshop</span>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">
+                      <a href="https://www.slideshare.net/robertmetzger1/apache-flink-community-updates-november-2016-berlin-meetup">Apache Flink Community Updates November 2016</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>Apache Flink Meetup Berlin</span>
+                      <span class="sep">&middot;</span>
+                      <span>Talk</span>
+                      <span class="sep">&middot;</span>
+                      <a href="https://www.slideshare.net/robertmetzger1/apache-flink-community-updates-november-2016-berlin-meetup">Slides</a>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">GOTO Night Amsterdam</span>
+                    <div class="entry-meta"><span>Talk</span></div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">
+                      <a href="https://berlinbuzzwords.de/16/session/data-streaming-architecture-apache-flink">A Data Streaming Architecture with Apache Flink</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>Berlin Buzzwords</span>
+                      <span class="sep">&middot;</span>
+                      <span>Talk</span>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Taipei Flink Meetup</span>
+                    <div class="entry-meta"><span>Talk</span></div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">
+                      <a href="https://www.slideshare.net/FlinkForward/robert-metzger-connecting-apache-flink-to-the-world-reviewing-the-streaming-connectors">Connecting Apache Flink to the World &mdash; Reviewing the Streaming Connectors</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>Flink Forward Berlin</span>
+                      <span class="sep">&middot;</span>
+                      <span>Talk</span>
+                      <span class="sep">&middot;</span>
+                      <a href="https://www.slideshare.net/FlinkForward/robert-metzger-connecting-apache-flink-to-the-world-reviewing-the-streaming-connectors">Slides</a>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- 2015 -->
+              <div class="year-group" data-year="2015">
+                <h3 class="year-label">2015</h3>
+                <ul class="entry-list">
+                  <li class="entry" data-type="article">
+                    <span class="entry-title">
+                      <a href="https://flink.apache.org/2015/12/18/flink-2015-a-year-in-review-and-a-lookout-to-2016/">Flink 2015: A Year in Review, and a Lookout to 2016</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>Apache Flink Blog</span>
+                      <span class="sep">&middot;</span>
+                      <span>Article</span>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="article">
+                    <span class="entry-title">
+                      <a href="https://www.ververica.com/blog/kafka-flink-a-practical-how-to">Kafka + Flink: A Practical, How-To Guide</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>Ververica Blog</span>
+                      <span class="sep">&middot;</span>
+                      <span>Article</span>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">
+                      <a href="https://www.slideshare.net/slideshow/architecture-of-flinks-streaming-runtime-apachecon-eu-2015/53325729">Architecture of Flink&rsquo;s Streaming Runtime</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>ApacheCon Big Data Europe</span>
+                      <span class="sep">&middot;</span>
+                      <span>Talk</span>
+                      <span class="sep">&middot;</span>
+                      <a href="https://www.slideshare.net/slideshow/architecture-of-flinks-streaming-runtime-apachecon-eu-2015/53325729">Slides</a>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Hadoop Summit San Jose</span>
+                    <div class="entry-meta"><span>Talk</span></div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Hadoop User Group Paris</span>
+                    <div class="entry-meta"><span>Talk</span></div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Apache Flink Meetups &mdash; Berlin, Munich, Chicago, Bay Area &amp; Big Data Beers Berlin</span>
+                    <div class="entry-meta"><span>Talks</span></div>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- 2014 -->
+              <div class="year-group" data-year="2014">
+                <h3 class="year-label">2014</h3>
+                <ul class="entry-list">
+                  <li class="entry" data-type="article">
+                    <span class="entry-title">
+                      <a href="https://opensource.googleblog.com/2014/09/google-summer-of-code-wrap-up-apache.html">Google Summer of Code Wrap-up: Apache Flink (previously Stratosphere)</a>
+                    </span>
+                    <div class="entry-meta">
+                      <span>Google Open Source Blog</span>
+                      <span class="sep">&middot;</span>
+                      <span>Article</span>
+                    </div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Bitkom Big Data Summit Hanau</span>
+                    <div class="entry-meta"><span>Talk</span></div>
+                  </li>
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Silicon Valley Hands On Programming Events &amp; Pasadena Big Data User Group</span>
+                    <div class="entry-meta"><span>Talks</span></div>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- 2013 -->
+              <div class="year-group" data-year="2013">
+                <h3 class="year-label">2013</h3>
+                <ul class="entry-list">
+                  <li class="entry" data-type="talk">
+                    <span class="entry-title">Big Data Beers Berlin Meetup</span>
+                    <div class="entry-meta"><span>Talk</span></div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </details>
         </section>
-      
+      </main>
 
-        <footer>
-          <small>This page was generated by <a href="http://pages.github.com">GitHub Pages</a>. Tactile theme by <a href="https://twitter.com/jasonlong">Jason Long</a></small>
-        </footer>
-
-                  <script type="text/javascript">
-            var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
-            document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
-          </script>
-          <script type="text/javascript">
-            try {
-              var pageTracker = _gat._getTracker("UA-2312664-2");
-            pageTracker._trackPageview();
-            } catch(err) {}
-          </script>
-
-      </div>
+      <footer class="site-footer">
+        <span>robertmetzger.de</span>
+        <a href="https://github.com/rmetzger/rmetzger.github.io">Source on GitHub</a>
+      </footer>
     </div>
+
+    <script>
+      (function () {
+        // Theme toggle
+        var toggle = document.getElementById('theme-toggle');
+        if (toggle) {
+          toggle.addEventListener('click', function () {
+            var root = document.documentElement;
+            var current = root.getAttribute('data-theme');
+            var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            var isDark = current === 'dark' || (!current && prefersDark);
+            var next = isDark ? 'light' : 'dark';
+            root.setAttribute('data-theme', next);
+            try {
+              localStorage.setItem('theme', next);
+            } catch (e) {}
+          });
+        }
+
+        // Category filter
+        var buttons = document.querySelectorAll('.filter-btn');
+        var yearGroups = document.querySelectorAll('.year-group');
+        var archive = document.getElementById('archive-earlier');
+        var archiveCount = document.getElementById('archive-count');
+
+        function applyFilter(filter) {
+          buttons.forEach(function (btn) {
+            btn.setAttribute('aria-pressed', btn.getAttribute('data-filter') === filter ? 'true' : 'false');
+          });
+
+          var earlierVisible = 0;
+          yearGroups.forEach(function (group) {
+            var entries = group.querySelectorAll('.entry');
+            var visibleInGroup = 0;
+            entries.forEach(function (entry) {
+              var match = filter === 'all' || entry.getAttribute('data-type') === filter;
+              entry.hidden = !match;
+              if (match) visibleInGroup++;
+            });
+            group.hidden = visibleInGroup === 0;
+            if (group.closest('#timeline-earlier')) {
+              earlierVisible += visibleInGroup;
+            }
+          });
+
+          if (archive) {
+            archive.hidden = earlierVisible === 0;
+            if (archiveCount) {
+              archiveCount.textContent = earlierVisible + (earlierVisible === 1 ? ' entry' : ' entries');
+            }
+          }
+        }
+
+        buttons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            applyFilter(btn.getAttribute('data-filter'));
+          });
+        });
+
+        // Initialize accurate archive count
+        applyFilter('all');
+      })();
+    </script>
   </body>
 </html>
